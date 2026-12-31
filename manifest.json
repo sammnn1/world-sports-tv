@@ -1,0 +1,58 @@
+{
+  "id": "com.worldsportstv.directory",
+  "version": "0.1.0",
+  "name": "World Sports TV",
+  "description": "International sports channel directory. Streams are only provided when an authorized playable URL is configured.",
+  "logo": "",
+  "types": [
+    "tv"
+  ],
+  "resources": [
+    "catalog",
+    {
+      "name": "meta",
+      "types": [
+        "tv"
+      ],
+      "idPrefixes": [
+        "wstv_"
+      ]
+    },
+    {
+      "name": "stream",
+      "types": [
+        "tv"
+      ],
+      "idPrefixes": [
+        "wstv_"
+      ]
+    }
+  ],
+  "catalogs": [
+    {
+      "type": "tv",
+      "id": "sports_world",
+      "name": "World Sports TV",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Brazil",
+            "Europe",
+            "Middle East",
+            "Africa",
+            "Asia",
+            "Americas",
+            "International"
+          ]
+        },
+        {
+          "name": "search"
+        }
+      ]
+    }
+  ],
+  "behaviorHints": {
+    "adult": false
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "_comment": "Copy this file to streams.local.json and add only direct HLS/DASH URLs you own or are explicitly authorized to redistribute. Do not add scraped or pirated streams.",
+  "wstv_example_channel": {
+    "name": "Official stream",
+    "title": "Authorized live stream",
+    "url": "https://YOUR-AUTHORIZED-STREAM-URL/index.m3u8"
+  }
+}

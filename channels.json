@@ -1,0 +1,137 @@
+[
+  {
+    "id": "wstv_espn_br",
+    "name": "ESPN Brasil",
+    "country": "Brazil",
+    "region": "Americas",
+    "sport": "Multi-sport",
+    "access": "Paid",
+    "official": "https://www.espn.com.br/"
+  },
+  {
+    "id": "wstv_sportv",
+    "name": "SporTV",
+    "country": "Brazil",
+    "region": "Americas",
+    "sport": "Multi-sport",
+    "access": "Paid",
+    "official": "https://ge.globo.com/sportv/"
+  },
+  {
+    "id": "wstv_bandsports",
+    "name": "BandSports",
+    "country": "Brazil",
+    "region": "Americas",
+    "sport": "Multi-sport",
+    "access": "Paid",
+    "official": "https://bandsports.band.uol.com.br/"
+  },
+  {
+    "id": "wstv_tyc",
+    "name": "TyC Sports",
+    "country": "Argentina",
+    "region": "Americas",
+    "sport": "Football / Multi-sport",
+    "access": "Mixed",
+    "official": "https://www.tycsports.com/"
+  },
+  {
+    "id": "wstv_sky_uk",
+    "name": "Sky Sports",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "sport": "Multi-sport",
+    "access": "Paid",
+    "official": "https://www.skysports.com/"
+  },
+  {
+    "id": "wstv_tntsports",
+    "name": "TNT Sports",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "sport": "Football / Multi-sport",
+    "access": "Paid",
+    "official": "https://www.tntsports.co.uk/"
+  },
+  {
+    "id": "wstv_bein",
+    "name": "beIN SPORTS",
+    "country": "International",
+    "region": "Middle East",
+    "sport": "Football / Multi-sport",
+    "access": "Paid",
+    "official": "https://www.beinsports.com/"
+  },
+  {
+    "id": "wstv_ssc",
+    "name": "SSC Sports",
+    "country": "Saudi Arabia",
+    "region": "Middle East",
+    "sport": "Football / Multi-sport",
+    "access": "Paid / regional",
+    "official": "https://www.ssc.tv/"
+  },
+  {
+    "id": "wstv_thmanyah",
+    "name": "Thmanyah",
+    "country": "Saudi Arabia",
+    "region": "Middle East",
+    "sport": "Football",
+    "access": "Regional / rights-dependent",
+    "official": "https://thmanyah.com/"
+  },
+  {
+    "id": "wstv_onsport",
+    "name": "ON Sport",
+    "country": "Egypt",
+    "region": "Africa",
+    "sport": "Football / Multi-sport",
+    "access": "Regional",
+    "official": "https://www.ontime-sports.com/"
+  },
+  {
+    "id": "wstv_superSport",
+    "name": "SuperSport",
+    "country": "South Africa / Africa",
+    "region": "Africa",
+    "sport": "Multi-sport",
+    "access": "Paid",
+    "official": "https://supersport.com/"
+  },
+  {
+    "id": "wstv_arryadia",
+    "name": "Arryadia",
+    "country": "Morocco",
+    "region": "Africa",
+    "sport": "Football / Multi-sport",
+    "access": "Some free programming; rights-dependent",
+    "official": "https://snrt.ma/"
+  },
+  {
+    "id": "wstv_espn_us",
+    "name": "ESPN",
+    "country": "United States",
+    "region": "Americas",
+    "sport": "Multi-sport",
+    "access": "Paid",
+    "official": "https://www.espn.com/watch/"
+  },
+  {
+    "id": "wstv_cbs",
+    "name": "CBS Sports",
+    "country": "United States",
+    "region": "Americas",
+    "sport": "Multi-sport",
+    "access": "Mixed",
+    "official": "https://www.cbssports.com/"
+  },
+  {
+    "id": "wstv_eurosport",
+    "name": "Eurosport",
+    "country": "Europe",
+    "region": "Europe",
+    "sport": "Multi-sport",
+    "access": "Paid / regional",
+    "official": "https://www.eurosport.com/"
+  }
+]
